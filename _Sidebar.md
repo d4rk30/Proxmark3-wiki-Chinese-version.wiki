@@ -1,6 +1,6 @@
 # Proxmark3 中文 Wiki
 
-* [主页]()
+* [主页](https://github.com/d4rk30/Proxmark3-wiki-Chinese-version/wiki)
 * [快速开始]()
 * [使用IDE（Windows）]()
 

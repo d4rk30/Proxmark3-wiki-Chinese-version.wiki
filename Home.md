@@ -20,7 +20,7 @@ Proxmark3 是一个强大且通用的 RFID（射频识别）工具，它仅有�
 * [Lab401 (FR)](https://lab401.com/)
 * [Hacker Warehouse (US)](https://www.hackerwarehouse.com/)
 
-商店评论 您可以在论坛部分的网上商店评论中找到这些在线商店的评论。
+商店评论 你可以在这里找到[网上商店的评论](http://www.proxmark.org/forum/viewforum.php?id=17)
 
 Proxmark III是RFID开发工具。通常，具有最新固件的“开箱即用” proxmark3可以在LF和HF模式下运行采集，并输出跟踪，已经非常有用，可以解码许多不同的标签类型，可以在ISO 15693和ISO 14443 a和b中进行某些操作模式，但是如果您真的想充分利用该设备，则需要开始增强固件以适应您的需求。
 

@@ -26,6 +26,6 @@ Proxmark3 是RFID的开发工具。通常具有最新固件的 Proxmark3 即可�
 
 只要您只想在已经编码到FPGA中的RF层上添加更高级别的功能，就没有VHDL技能就可以了，但是如果您想更深入地学习并且让proxmark3支持新的调制，则需要修改FPGA Verilog代码，这是一个有趣的练习，如果您有动力或者已经是该领域的专业人士，但是如果您入门，则非常耗时！
 
-现在，您应该对这个工具是否适合您有个好主意！
+现在，您对这个工具是否有一些好的想法了！
 
 对此还感兴趣吗？您可以继续 Wiki 的[入门](https://github.com/d4rk30/Proxmark3-wiki-Chinese-version/wiki/%E5%85%A5%E9%97%A8)部分。

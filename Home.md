@@ -4,4 +4,10 @@
 为了进一步帮助 Proxmark3 的初学者，我们在此 Wiki 中尝试记录所有命令及其用法。欢迎您加入我们的 [proxmark.org](http://www.proxmark.org/forum/index.php) 论坛，以了解最新消息，寻求帮助或讨论新想法。
 
 # 它是什么
+proxmark3是一个强大且通用的射频识别工具，它仅有一副扑克牌的大小，被设计用于窥探、监听和模拟从低频(125kHz)到高频(13.56MHz)标签的一切内容。
+![](https://raw.githubusercontent.com/Proxmark/proxmark3/gh-pages/images/wiki/prox3-straight.jpg)
+
+来自原始网站的说明:
+
+该设备几乎可以作用于从低频(125 kHz)或高频(13.56 MHz)的各种类型的 RFID tag。它可以作为一个阅读器。用来窃听另一个阅读器和 tag 之间的事务。它可以从更近的距离分析从空中接收到的信号，例如执行攻击，我们可以从标签的瞬时功耗获取信息。它可以假装自己是一个标签。它还能够执行一些不太明显有用的操作，这些操作可能对开发工作很有用。
 # 它适合我吗？

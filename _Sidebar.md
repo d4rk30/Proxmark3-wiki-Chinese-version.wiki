@@ -33,12 +33,12 @@
 
 ## 低频（125-134kHz）
 * [低频标签操作]()
-* [EM4102 测试]()
-* [LF Graph 测试]()
+* [EM4102 实战演练]()
+* [LF Graph 实战演练]()
 
 
 ## 高频（13.56MHz）
 * [Generic ISO14443 操作]()
-* [Mifare Tag 操作]()
-* [Mifare Short HOW-TO]()
+* [Mifare 标签操作]()
+* [Mifare 常见问题]()
 * [Generic ISO15693 操作]()

@@ -1,5 +1,5 @@
 # 介绍
-这个主页由全世界的爱好者进行维护，他们不断改进维护 Proxmark3 的功能。此项目最初由 Jonathan Westhues 进行设计和开发，并采用GPL协议进行开源。我们建议您访问他的[网站](http://cq.cx/proxmark3.pl)，阅读有关他制作 Proxmark3 的原始文章，并了解从基本的 [prox](http://cq.cx/prox.pl) 到 [markII](http://cq.cx/proxmarkii.pl) ，到最终版的 [proxmark3](http://cq.cx/proxmark3.pl) 的开发历史。特别提示：在 Jonathan 的个人网站上有关于这个开发板的部分文章可能已经过时了, 一些最新的功能继续由其他的爱好者进行开发, 例如，[Gerhard de Koning Gans](http://gerhard.dekoninggans.nl/proxmark/software) 添加了对 ISO-14443a 的支持，还有许多其他的爱好者利用自己的业余时间对 Proxmark3 进行新的功能开发。
+这个主页由全世界的爱好者进行维护，他们不断改进维护 Proxmark3 的功能。此项目最初由 Jonathan Westhues 进行设计和开发，并采用GPL协议进行开源。我们建议您访问他的[网站](http://cq.cx/proxmark3.pl)，阅读有关他制作 Proxmark3 的原始文章，并了解从基本的 [prox](http://cq.cx/prox.pl) 到 [markII](http://cq.cx/proxmarkii.pl) ，到最终版的 [Proxmark3](http://cq.cx/proxmark3.pl) 的开发历史。特别提示：在 Jonathan 的个人网站上有关于这个开发板的部分文章可能已经过时了, 一些最新的功能继续由其他的爱好者进行开发, 例如，[Gerhard de Koning Gans](http://gerhard.dekoninggans.nl/proxmark/software) 添加了对 ISO-14443a 的支持，还有许多其他的爱好者利用自己的业余时间对 Proxmark3 进行新的功能开发。
 
 为了进一步帮助 Proxmark3 的初学者，我们在此 Wiki 中尝试记录所有命令及其用法。欢迎您加入我们的 [proxmark.org](http://www.proxmark.org/forum/index.php) 论坛，以了解最新消息、寻求帮助或讨论新想法。
 
@@ -13,9 +13,9 @@ Proxmark3 是一个强大且通用的 RFID（射频识别）工具，它仅有�
 该设备几乎可以作用于从低频(125 kHz)或高频(13.56 MHz)的各种类型的 RFID tag。它可以作为一个阅读器。用来窃听另一个阅读器和 tag 之间的事务。它可以从更近的距离分析从空中接收到的信号，例如执行一种攻击，在这种攻击中，我们能够从标签的瞬时功耗中获得信息。它还可以伪造自己是一个 tag。能够执行一些不太明显而有用的操作，这些操作可能对开发工作很有用。
 
 # 它适合我吗？
-需要指出的是，proxmark3并不适合初学者。如果您对电子学、嵌入式编程、一些RF设计和ISO标准还不是很熟悉，那么这个设备可能会比其他任何设备带给您更大的挫折!不了解RFID背后基本原理的用户可能难以使用该设备。
+需要指出的是，Proxmark3并不适合初学者。如果您还不太熟悉电子设备，嵌入式编程，一些RF设计和ISO标准，那么该设备可能会给您带来更多的挫败感！不了解RFID背后基本原理的用户可能会难以使用该设备。
 
-如果你是一个相当硬的核心，你可以自己建立一个。Eagle PCB设计，gerber文件等都是免费提供的。有一个更新的组件清单，可以帮助您从任何主要供应商的组件。或者你也可以从其他地方买现成的木板
+如果了解上述内容，并且动手能力很强，你可以自己尝试制作 Proxmark3。Eagle PCB 设计图，gerber 文件等都是免费获取。这里有一个更新的组件清单，可以帮助您从主要供应商处进行采购，或者您也可以其他地方购买现成的开发板。
 
 * Sneaktechnology (ASIA/OCEANIA)
 * RFx Secure (SG)

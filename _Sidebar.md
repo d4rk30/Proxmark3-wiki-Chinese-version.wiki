@@ -1,7 +1,7 @@
 # Proxmark3 中文 Wiki
 
 * [主页](https://github.com/d4rk30/Proxmark3-wiki-Chinese-version/wiki)
-* [入门](https://github.com/d4rk30/Proxmark3-wiki-Chinese-version/wiki/%E5%BF%AB%E9%80%9F%E5%BC%80%E5%A7%8B)
+* [入门](https://github.com/d4rk30/Proxmark3-wiki-Chinese-version/wiki/%E5%85%A5%E9%97%A8)
 * [使用IDE（Windows）]()
 
 ## 硬件
